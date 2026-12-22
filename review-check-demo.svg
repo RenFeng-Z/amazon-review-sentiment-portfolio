@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="500" viewBox="0 0 1040 500" role="img" aria-labelledby="title desc">
+<title id="title">评论情感与逐条核查示意</title><desc id="desc">模拟数据：正面五条、负面三条、中性四条。评论 104 的星级与文本判断不同。</desc>
+<rect width="1040" height="500" rx="22" fill="#eef4f6"/>
+<rect x="34" y="32" width="972" height="436" rx="18" fill="#fff" stroke="#d7e4e9"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#162c3b">
+<text x="65" y="83" font-size="26" font-weight="700">评论分布与逐条核查</text>
+<rect x="759" y="57" width="214" height="37" rx="18" fill="#e4f3ef"/>
+<text x="866" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#14665d">模拟数据 · 独立示意</text>
+<g fill="#edf3f6"><rect x="65" y="122" width="214" height="92" rx="10"/><rect x="296" y="122" width="214" height="92" rx="10"/><rect x="527" y="122" width="214" height="92" rx="10"/><rect x="758" y="122" width="215" height="92" rx="10"/></g>
+<g font-size="17" fill="#456274"><text x="84" y="151">实际分析</text><text x="315" y="151">正面</text><text x="546" y="151">负面</text><text x="777" y="151">中性</text></g>
+<g font-size="33" font-weight="700"><text x="84" y="193">12</text><text x="315" y="193">5</text><text x="546" y="193">3</text><text x="777" y="193">4</text></g>
+<text x="65" y="262" font-size="19" fill="#14665d" font-weight="700">仅看星级与文本判断不同</text>
+<rect x="65" y="282" width="908" height="137" rx="10" fill="#f6f9fa" stroke="#dce6e9"/>
+<text x="83" y="320" font-size="18" font-weight="700">评论 104</text><text x="219" y="320" font-size="18">2 星</text><text x="335" y="320" font-size="18">文本正面</text><text x="509" y="320" font-size="18">情感分数 +0.75</text>
+<path d="M82 341 H954" stroke="#dce6e9"/>
+<text x="83" y="384" font-size="21">The tea is wonderful and I love the flavor.</text>
+</g></svg>
